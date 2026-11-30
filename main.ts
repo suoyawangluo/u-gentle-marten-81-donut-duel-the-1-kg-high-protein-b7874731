@@ -1,16 +1,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const recipe = `1 kg High-Protein Donuts — golden, never greasy.
+const recipe = `1 kg High-Protein Donuts — golden, never greasy. Makes about 24 donuts.
 
 Ingredients: 1 kg high-protein flour, 12 g instant yeast, 90 g sugar, 3 eggs (150 g), 450 ml warm milk, 70 g soft butter, 18 g salt.
 
-Mix flour, yeast, sugar and salt. Add eggs and milk at 35°C; mix to a shaggy dough.
+Mix flour, yeast, sugar, salt. Add eggs and milk at 35°C; mix to a shaggy dough.
 
-Knead 10 minutes, then knead in butter and knead 8 more minutes until smooth and elastic. Rest 10 minutes.
+Knead 10 minutes, work in the butter, knead 8 more minutes until smooth and elastic. Rest 10 minutes.
 
 Proof 60 minutes at 27°C until doubled. Roll 1.5 cm thick, cut rings, proof 30 minutes at 27°C until puffy.
 
-Fry at 175°C, 60-90 seconds a side, until deep golden. Drain on a rack 5 minutes.
+Fry at 175°C, 60-90 seconds a side, until golden. Drain on a rack.
 
 Toppings: (1) Vanilla glaze: 200 g icing sugar, 4 tbsp milk, 1 tsp vanilla; dip warm donuts. (2) Cinnamon sugar: 150 g sugar, 2 tsp cinnamon; toss hot donuts.
 
